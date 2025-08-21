@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="abyssalascentresync"
+version="1.0.0"
+displayName="Abyssal Ascent Resync"
+authors="you"
+description='''F8: Ultra-hard resync (server respawn + snapback) to fix post-portal desync.'''
+
+[[dependencies.abyssalascentresync]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.abyssalascentresync]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
